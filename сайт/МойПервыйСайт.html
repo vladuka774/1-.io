@@ -1,0 +1,204 @@
+МойПервыйСайт/
+│   <html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Мой первый сайт</title>
+    <style>
+        /* Общие стили для всего сайта */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Шапка сайта (меню) */
+        .navbar {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 1rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-menu {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-menu a:hover {
+            background-color: #667eea;
+            color: white;
+        }
+
+        /* Главный контейнер с контентом */
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* Карточка как на прошлом уроке, но улучшенная */
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Стиль для аватарки */
+        .avatar {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .avatar img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #667eea;
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #667eea;
+            font-weight: 500;
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+
+        .bio {
+            border-top: 2px solid #f0f0f0;
+            padding-top: 30px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #667eea;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: #764ba2;
+            transform: scale(1.05);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .skill-tag {
+            background-color: #f0f0f0;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигационное меню -->
+    <div class="navbar">
+        <div class="nav-menu">
+            <a href="index.html">🏠 Главная</a>
+            <a href="pages/about.html">👤 Обо мне</a>
+            <a href="#">📝 Блог</a>
+            <a href="#">📞 Контакты</a>
+        </div>
+    </div>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <div class="card">
+            <!-- Блок с аватаркой -->
+            <div class="avatar">
+                <img src="images/avatar.jpg" alt="Моя аватарка">
+            </div>
+
+            <h1>Привет, я [vibeekx]!</h1>
+            <div class="subtitle">Начинающий веб-разработчик</div>
+
+            <p>Добро пожаловать на мой первый сайт! Я только начинаю свой путь в веб-разработке, и это моя первая страница, созданная с нуля.</p>
+
+            <!-- Блок с навыками -->
+            <div class="bio">
+                <h3>📚 Что я уже умею:</h3>
+                <div class="skills">
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Git (скоро)</span>
+                </div>
+
+                <h3>🎯 Мои цели:</h3>
+                <ul>
+                    <li>Выучить JavaScript</li>
+                    <li>Создать 5 своих проектов</li>
+                    <li>Найти первых клиентов</li>
+                </ul>
+
+                <!-- Кнопка-ссылка на вторую страницу -->
+                <a href="pages/about.html" class="btn">Узнать больше обо мне →</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 - Мой первый сайт.</p>
+        </footer>
+    </div>
+</body>
+</html>
+│
+├───images/
+│
+└───pages/
